@@ -1,0 +1,80 @@
+{
+  "basic": {
+    "name": "Your Name",
+    "nameEn": "Name Pinyin",
+    "title": "Job Title",
+    "email": "your-email@example.com",
+    "phone": "+86 138-XXXX-XXXX",
+    "location": "City, Province",
+    "party": "",
+    "birth": "XXXX.XX",
+    "jobIntention": ["Position 1", "Position 2", "Position 3"],
+    "selfEvaluation": [
+      "Professional ability description...",
+      "Organizational collaboration skills...",
+      "Hands-on and communication skills...",
+      "Self-motivation description...",
+      "Independent task completion ability..."
+    ],
+    "social": [
+      { "name": "GitHub", "url": "https://github.com/yourusername", "icon": "github" },
+      { "name": "Email", "url": "mailto:your-email@example.com", "icon": "mail" },
+      { "name": "LinkedIn", "url": "https://linkedin.com/in/yourusername", "icon": "linkedin" }
+    ]
+  },
+  "education": [
+    {
+      "school": "University Name",
+      "degree": "Bachelor / Master / PhD",
+      "major": "Major Name",
+      "startDate": "20XX.XX",
+      "endDate": "20XX.XX",
+      "gpa": "GPA or Honors",
+      "courses": ["Course 1", "Course 2", "Course 3"]
+    }
+  ],
+  "internships": [
+    {
+      "company": "Company Name",
+      "title": "Position Title",
+      "startDate": "20XX.XX",
+      "endDate": "20XX.XX",
+      "description": [
+        "Work description 1",
+        "Work description 2",
+        "Work description 3"
+      ]
+    }
+  ],
+  "workExperience": [
+    {
+      "company": "Company Name",
+      "title": "Position Title",
+      "startDate": "20XX.XX",
+      "endDate": "Present",
+      "description": [
+        "Work description 1",
+        "Work description 2",
+        "Work description 3"
+      ]
+    }
+  ],
+  "skills": {
+    "certs": ["Certification 1", "Certification 2"],
+    "tools": ["Tool 1", "Tool 2", "Tool 3"],
+    "office": ["Office Skill 1", "Office Skill 2"],
+    "programming": ["Programming Language 1", "Programming Language 2"]
+  },
+  "patents": [
+    { "title": "Patent Title", "status": "Granted / Published" }
+  ],
+  "softwareCopyrights": [
+    { "title": "Software Copyright Title", "status": "Granted" }
+  ],
+  "competitions": [
+    { "date": "20XX", "title": "Competition Name", "level": "Award Level" }
+  ],
+  "honors": [
+    { "date": "20XX.XX-20XX.XX", "title": "Honor / Scholarship Name" }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "nav": {
+    "home": "Home",
+    "blog": "Blog",
+    "language": "中文"
+  },
+  "hero": {
+    "tagline": "Hardware Test Engineer | Refrigeration & AC",
+    "subtitle": "Transforming engineering passion into practical solutions",
+    "scrollHint": "Scroll Down"
+  },
+  "sections": {
+    "about": "About Me",
+    "education": "Education",
+    "experience": "Experience",
+    "skills": "Skills",
+    "achievements": "Research & Competitions",
+    "honors": "Honors"
+  },
+  "about": {
+    "info": "Personal Info",
+    "party": "Political Affiliation",
+    "birth": "Date of Birth",
+    "location": "Location",
+    "phone": "Phone",
+    "email": "Email",
+    "evaluation": "Self Evaluation"
+  },
+  "education": {
+    "gpa": "GPA",
+    "courses": "Major Courses",
+    "graduation": "Outstanding Graduate"
+  },
+  "experience": {
+    "internship": "Internships",
+    "work": "Work Experience",
+    "present": "Present"
+  },
+  "skills": {
+    "certifications": "Certifications",
+    "engineeringTools": "Engineering Tools",
+    "officeSoftware": "Office Software",
+    "programming": "Programming"
+  },
+  "achievements": {
+    "patents": "Patents",
+    "copyrights": "Software Copyrights",
+    "competitions": "Competitions",
+    "granted": "Granted",
+    "published": "Published"
+  },
+  "blog": {
+    "title": "Blog",
+    "readMore": "Read More",
+    "backToList": "Back to List",
+    "noPosts": "No posts yet"
+  },
+  "common": {
+    "theme": {
+      "light": "Light Mode",
+      "dark": "Dark Mode"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "nav": {
+    "home": "首页",
+    "blog": "博客",
+    "language": "EN"
+  },
+  "hero": {
+    "tagline": "硬件测试工程师 | 制冷空调方向",
+    "subtitle": "将工程热情转化为实际解决方案",
+    "scrollHint": "向下滚动"
+  },
+  "sections": {
+    "about": "关于我",
+    "education": "教育背景",
+    "experience": "工作经历",
+    "skills": "专业技能",
+    "achievements": "科研与竞赛",
+    "honors": "所获荣誉"
+  },
+  "about": {
+    "info": "个人信息",
+    "party": "政治面貌",
+    "birth": "出生年月",
+    "location": "现居住地",
+    "phone": "电话",
+    "email": "邮箱",
+    "evaluation": "自我评价"
+  },
+  "education": {
+    "gpa": "绩点",
+    "courses": "主修课程",
+    "graduation": "优秀毕业生"
+  },
+  "experience": {
+    "internship": "实习经历",
+    "work": "工作经历",
+    "present": "至今"
+  },
+  "skills": {
+    "certifications": "证书",
+    "engineeringTools": "工程工具",
+    "officeSoftware": "办公软件",
+    "programming": "编程语言"
+  },
+  "achievements": {
+    "patents": "发明专利",
+    "copyrights": "软件著作权",
+    "competitions": "学科竞赛",
+    "granted": "已授权",
+    "published": "已公开"
+  },
+  "blog": {
+    "title": "博客",
+    "readMore": "阅读更多",
+    "backToList": "返回列表",
+    "noPosts": "暂无文章"
+  },
+  "common": {
+    "theme": {
+      "light": "亮色模式",
+      "dark": "暗色模式"
+    }
+  }
+}

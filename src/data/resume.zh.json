@@ -1,0 +1,80 @@
+{
+  "basic": {
+    "name": "你的名字",
+    "nameEn": "Your Name",
+    "title": "职位 / 头衔",
+    "email": "your-email@example.com",
+    "phone": "+86 138-XXXX-XXXX",
+    "location": "城市，省份",
+    "party": "",
+    "birth": "XXXX.XX",
+    "jobIntention": ["意向岗位 1", "意向岗位 2", "意向岗位 3"],
+    "selfEvaluation": [
+      "专业能力描述...",
+      "组织协作能力描述...",
+      "动手能力与沟通能力描述...",
+      "自我驱动力描述...",
+      "独立完成任务能力描述..."
+    ],
+    "social": [
+      { "name": "GitHub", "url": "https://github.com/yourusername", "icon": "github" },
+      { "name": "Email", "url": "mailto:your-email@example.com", "icon": "mail" },
+      { "name": "LinkedIn", "url": "https://linkedin.com/in/yourusername", "icon": "linkedin" }
+    ]
+  },
+  "education": [
+    {
+      "school": "XX 大学",
+      "degree": "本科 / 硕士 / 博士",
+      "major": "专业名称",
+      "startDate": "20XX.XX",
+      "endDate": "20XX.XX",
+      "gpa": "GPA 或 荣誉",
+      "courses": ["课程 1", "课程 2", "课程 3"]
+    }
+  ],
+  "internships": [
+    {
+      "company": "公司名称",
+      "title": "岗位名称",
+      "startDate": "20XX.XX",
+      "endDate": "20XX.XX",
+      "description": [
+        "工作内容描述 1",
+        "工作内容描述 2",
+        "工作内容描述 3"
+      ]
+    }
+  ],
+  "workExperience": [
+    {
+      "company": "公司名称",
+      "title": "岗位名称",
+      "startDate": "20XX.XX",
+      "endDate": "至今",
+      "description": [
+        "工作内容描述 1",
+        "工作内容描述 2",
+        "工作内容描述 3"
+      ]
+    }
+  ],
+  "skills": {
+    "certs": ["证书 1", "证书 2"],
+    "tools": ["工具 1", "工具 2", "工具 3"],
+    "office": ["Office 技能 1", "Office 技能 2"],
+    "programming": ["编程语言 1", "编程语言 2"]
+  },
+  "patents": [
+    { "title": "专利名称", "status": "已授权 / 已公开" }
+  ],
+  "softwareCopyrights": [
+    { "title": "软件著作权名称", "status": "已授权" }
+  ],
+  "competitions": [
+    { "date": "20XX年", "title": "竞赛名称", "level": "奖项等级" }
+  ],
+  "honors": [
+    { "date": "20XX.XX-20XX.XX", "title": "荣誉 / 奖学金名称" }
+  ]
+}
